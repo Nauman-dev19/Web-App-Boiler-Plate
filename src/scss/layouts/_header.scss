@@ -1,0 +1,9 @@
+@use '../abstracts' as *;
+header {
+	max-width: 1440px;
+	width: 100%;
+	height: auto;
+	background-color: $color-primary;
+	color: $text-light;
+	padding: calculate-rem(8) calculate-rem(12);
+}
